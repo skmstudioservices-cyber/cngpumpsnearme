@@ -1,0 +1,69 @@
+{
+  "origin": "https://cngpumpsnearme.pages.dev",
+  "siteName": "CNG Pumps Near Me",
+  "slug": "cng-station-refuelling-and-safety-guide",
+  "categoryLabel": "CNG station",
+  "kicker": "CNG refuelling and safety",
+  "title": "Finding a CNG Pump Near You: Refuelling, Station Checks and Safety",
+  "description": "Plan a CNG refuelling stop with checks for station access, operating status, vehicle compatibility, queue conditions and safe refuelling practices.",
+  "intro": "A CNG station map listing is a discovery tool, not a live guarantee of pressure, supply, operating hours or queue length. Confirm station status with the operator where possible and follow the instructions of trained station staff during refuelling.",
+  "guideCardTitle": "CNG guide: station access, refuelling and safety",
+  "guideCardDescription": "Prepare for a CNG stop and follow the station's operating and safety instructions.",
+  "sections": [
+    {
+      "heading": "Check the station and vehicle compatibility",
+      "body": "CNG availability and station access vary by city, operator and time. Check whether the station serves the vehicle type, its current operating status and the approach route. Use only an approved, correctly maintained CNG system installed for the vehicle; never attempt to modify or refill a system outside authorised procedures.",
+      "points": [
+        "Confirm the station is open and dispensing before travelling.",
+        "Check whether the station supports the vehicle's CNG system and connector.",
+        "Follow entry and queue instructions from station staff.",
+        "Use only authorised stations and approved equipment."
+      ]
+    },
+    {
+      "heading": "Follow safe refuelling procedures",
+      "body": "CNG refuelling should be performed by trained station staff using the approved dispenser and vehicle connection. Switch off the engine and follow station signage. Do not smoke, use open flames or operate electronic equipment where prohibited. If you smell gas, hear an unusual leak or notice damage, stop and alert staff immediately.",
+      "points": [
+        "Switch off the engine and follow the station's instructions.",
+        "Do not smoke or use flames near the dispenser.",
+        "Do not handle or alter the nozzle or vehicle cylinder fittings.",
+        "Alert staff to any suspected leak or equipment fault."
+      ]
+    },
+    {
+      "heading": "Plan for queues, prices and receipts",
+      "body": "Prices, queues and operating hours are operator- and location-specific and can change. Check posted rates at the station and retain the receipt. Do not rely on old price data or a generic estimate. If the station is closed or unavailable, use an alternative verified operator location rather than stopping unsafely on a highway shoulder.",
+      "points": [
+        "Check the displayed rate at the pump before refuelling.",
+        "Keep the transaction receipt for the vehicle's records.",
+        "Allow for queue time during peak demand.",
+        "Use the operator's official support channel for billing or service issues."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a CNG map listing confirm that a pump is open right now?",
+      "a": "Only a verified live operator feed could do that. A directory pin may be outdated, so confirm current operating status with the station or operator before travelling."
+    },
+    {
+      "q": "Can I refuel a CNG vehicle at any gas station?",
+      "a": "No. Use a designated CNG station and an approved compatible vehicle system. Follow station staff and manufacturer instructions."
+    },
+    {
+      "q": "Who should connect the CNG dispenser to the vehicle?",
+      "a": "Follow the station's authorised procedure and use trained station staff. Do not modify fittings or attempt an unapproved connection."
+    },
+    {
+      "q": "What should I do if I smell gas during refuelling?",
+      "a": "Stop the process, avoid ignition sources and alert station staff immediately. Follow the site's emergency instructions and move to safety."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Petroleum and Natural Gas Regulatory Board",
+      "url": "https://pngrb.gov.in/",
+      "note": "Official downstream gas-sector regulator information."
+    }
+  ]
+}
