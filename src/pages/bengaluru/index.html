@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0M6041TYXM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0M6041TYXM');</script><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CNG Pumps in Bengaluru — Live Map, Areas &amp; Timings</title>
+<meta name="description" content="Live map of CNG pumps in Delhi NCR, Mumbai, Gujarat and 12+ more Indian cities. Station brands, timings and turn-by-turn directions via DIGIPIN.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://cngpumpsnearme.pages.dev/bengaluru/">
+<meta property="og:title" content="Cng pumps in Bengaluru — Live Map &amp; Areas">
+<meta property="og:description" content="Live map of CNG pumps in Delhi NCR, Mumbai, Gujarat and 12+ more Indian cities. Station brands, timings and turn-by-turn directions via DIGIPIN.">
+<meta property="og:type" content="website">
+<!--GSC-VERIFY-->
+<!--MONETAG-->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='#2563eb'/><text x='50' y='68' font-size='46' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>C</text></svg>">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ac:#2563eb;--acsoft:#2563ebS}
+body{font-family:ui-sans-serif,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1e293b;background:#f8fafc;line-height:1.6}
+a{color:var(--ac)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+header{background:#0f172a;color:#fff;padding:14px 0}
+header .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{width:40px;height:40px;border-radius:11px;background:var(--ac);display:grid;place-items:center;font-weight:800;color:#fff}
+header b{font-size:1.05rem}
+header small{display:block;color:#94a3b8;font-size:.72rem}
+.hero{background:#0f172a;color:#fff;padding:28px 0 18px}
+.hero h1{font-size:clamp(1.5rem,3.6vw,2.1rem);letter-spacing:-.02em}
+.hero p{color:#cbd5e1;margin-top:8px;max-width:680px;font-size:.98rem}
+.search{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+.search input{flex:1;min-width:200px;padding:11px 14px;border-radius:10px;border:1px solid #334155;background:#1e293b;color:#fff;font-size:.95rem;font-family:inherit}
+.search input:focus{outline:1px solid var(--ac)}
+.search button{padding:11px 16px;border-radius:10px;border:none;background:var(--ac);color:#fff;font-weight:700;cursor:pointer;font-size:.9rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{padding:7px 14px;border-radius:99px;border:1px solid #334155;background:#1e293b;color:#cbd5e1;font-size:.82rem;cursor:pointer;font-weight:600;text-decoration:none;display:inline-block}
+.chip:hover{background:var(--ac);color:#fff;border-color:var(--ac)}
+.mapbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 0}
+#count{font-weight:700;font-size:.92rem}
+#routeinfo{font-size:.85rem;font-weight:700;color:#0f172a;background:var(--acsoft);border:1px solid var(--ac);padding:6px 12px;border-radius:8px}
+.cpl{color:var(--ac);cursor:pointer;font-weight:700;font-size:.72rem}
+.fbtn{padding:5px 12px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;font-size:.78rem;font-weight:600;cursor:pointer;color:#475569}
+.fbtn.on{background:var(--acsoft);border-color:var(--ac);color:#0f172a}
+#addbtn{margin-left:auto}
+#map{height:70vh;min-height:420px;border-radius:14px;border:1px solid #e2e8f0;z-index:1}
+#addhint{display:none;background:#fef3c7;border:1px solid #f59e0b;color:#92400e;padding:8px 14px;border-radius:8px;font-size:.85rem;font-weight:600;margin-top:10px}
+.legend{font-size:.75rem;color:#64748b;margin-top:8px}
+main{padding:26px 0 10px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:20px 22px;margin:16px 0}
+.card h2{font-size:1.12rem;margin-bottom:10px}
+.card h3{font-size:.97rem;margin:14px 0 6px}
+.card p{margin:8px 0;color:#334155;font-size:.94rem}
+.card ul,.card ol{margin:8px 0 8px 22px;color:#334155;font-size:.94rem}
+.card li{margin:5px 0}
+.tips{background:var(--acsoft);border:1px solid var(--ac)}
+details{border:1px solid #e2e8f0;border-radius:10px;margin:8px 0;background:#fff}
+summary{padding:12px 14px;font-weight:600;cursor:pointer;font-size:.93rem}
+details p{padding:0 14px 12px;color:#334155;font-size:.92rem}
+.areas{display:flex;gap:8px;flex-wrap:wrap}
+.area{background:var(--acsoft);border:1px solid var(--ac);color:#0f172a;padding:5px 12px;border-radius:99px;font-size:.8rem;font-weight:600}
+.cities{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.cities a{display:block;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-weight:600;text-decoration:none;color:#1e293b}
+.cities a:hover{border-color:var(--ac);color:var(--ac)}
+footer{margin-top:34px;padding:20px 0;border-top:1px solid #e2e8f0;color:#64748b;font-size:.78rem;text-align:center}
+footer a{color:#64748b}
+.leaflet-popup-content{font-size:.84rem;line-height:1.5}
+.pp b{display:block;margin-bottom:4px}
+.pp .row{color:#475569}
+.dirb{margin-top:8px;background:var(--ac);color:#fff;border:none;border-radius:8px;padding:7px 12px;font-weight:700;cursor:pointer;font-size:.8rem;font-family:inherit}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(10px);background:#0f172a;color:#fff;padding:10px 18px;border-radius:10px;font-size:.85rem;font-weight:600;opacity:0;transition:.3s;pointer-events:none;z-index:999}
+#toast.show{opacity:1;transform:translateX(-50%)}
+@media(max-width:700px){#map{height:60vh}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"CNG Pumps in Bengaluru — Live Map & Areas","url":"https://cngpumpsnearme.pages.dev/bengaluru/","isPartOf":{"@type":"WebSite","name":"CNG Pumps Near Me","url":"https://cngpumpsnearme.pages.dev/"},"about":{"@type":"Thing","name":"CNG pumps in Bengaluru"},"inLanguage":"en-IN"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cngpumpsnearme.pages.dev/"},{"@type":"ListItem","position":2,"name":"Bengaluru","item":"https://cngpumpsnearme.pages.dev/bengaluru/"}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">C</div><div><b>CNG Pumps Near Me</b><small>SKM Studio Network · live OSM data · DIGIPIN directions</small></div></div></header>
+<div class="hero"><div class="wrap">
+<h1>CNG Pumps in Bengaluru — Live Map &amp; Areas</h1>
+<p>Every mapped CNG station on one map — tap a pin for details and DIGIPIN-precise directions. Crowd-sourced, refreshed monthly.</p>
+<div class="search"><input id="q" placeholder="Search by name / area / operator…"><button id="locbtn">📍 Near me</button></div>
+<div class="chips" id="chips"></div>
+</div></div>
+<div class="wrap">
+<div class="mapbar"><span id="count">Pick a city…</span><span id="routeinfo"></span><span id="filters"></span><button class="fbtn" id="addbtn">➕ Add a missing spot</button></div>
+<div id="addhint">📍 Now click the exact spot on the map — we'll generate its DIGIPIN and a suggestion you can submit for review.</div>
+<div id="map"></div>
+<div class="legend">● green = free · tap any pin → DIGIPIN + 🧭 directions drawn right here on the map · data © OpenStreetMap contributors (ODbL)</div>
+<div id="toast"></div>
+<main>
+<div class="card"><h2>Cng pumps in Bengaluru</h2>
+<p>Bengaluru&#x27;s traffic means long detours — check the map for a CNG pump near your route in Indiranagar, Koramangala, Whitefield or anywhere in the city.</p>
+<p>The map above shows <b><span id="citycount">…</span> CNG pumps</b> currently mapped across Bengaluru — filter by your needs, tap a pin for its <b>DIGIPIN</b>, then tap <b>🧭 Directions</b> to draw the route on the map itself.</p>
+<div class="areas"><span class="area">MG Road</span><span class="area">Koramangala</span><span class="area">Indiranagar</span><span class="area">Whitefield</span><span class="area">Jayanagar</span><span class="area">Hebbal</span><span class="area">Electronic City</span></div>
+<p class="legend" style="margin-top:10px">Popular Bengaluru areas with mapped CNG pumps — zoom into any of them on the map.</p></div>
+<div class="card"><h2>🗺 How to find a CNG station near you</h2>
+<p>Open <b>Google Maps</b> and search <b>"CNG pump near me"</b> or "CNG station". You'll get the nearest stations with distance, directions, opening hours and user-submitted info on queues and pressure. Many listings also show whether the station serves cars, autos or both — some have separate lanes.</p>
+<p>CNG apps and official locators help too: IGL, MGL, GGL and Adani Gas all publish station lists for their cities on their websites.</p></div>
+<div class="card"><h2>🏙 Which Indian cities have CNG?</h2>
+<p>CNG is widely available in a growing list of cities and their surrounding regions, including:</p>
+<ul><li><b>Delhi NCR</b> — one of the densest CNG networks (IGL and Adani)</li>
+<li><b>Mumbai & Thane region</b> (Mahanagar Gas)</li><li><b>Gujarat</b> — Ahmedabad, Surat, Vadodara, Rajkot and more (Gujarat Gas)</li>
+<li><b>Uttar Pradesh & Uttarakhand</b> — Lucknow, Kanpur, Agra, Varanasi, Meerut and others</li>
+<li><b>Maharashtra</b> — Pune, Nashik, Nagpur belt</li><li><b>Punjab, Haryana, Rajasthan, Madhya Pradesh, Telangana, Karnataka, Tamil Nadu, Kerala, West Bengal, Bihar, Jharkhand, Odisha, Assam</b> — expanding networks in major cities and along key highway corridors.</li></ul>
+<p>Coverage changes fast — always confirm with Google Maps or the gas company's site before a long trip on CNG.</p></div>
+<div class="card"><h2>⛽ CNG pump timings & smart filling tips</h2>
+<ul><li><b>Timings:</b> most stations open around 6 AM and close around 10 PM. Highway and airport-area stations are more likely to run 24×7.</li>
+<li><b>Beat the queue:</b> early morning (before 8 AM) and mid-afternoon are usually the fastest. Avoid the start and end of the day when autos and taxis refuel.</li>
+<li><b>Pressure matters:</b> filling is best when station pressure is high — queues in peak hours often mean slower, partial fills.</li>
+<li><b>Carry cash/UPI:</b> most stations accept UPI and cards now, but cash is still the fastest at crowded pumps.</li></ul></div>
+<div class="card"><h2>❓ Cng pumps in Bengaluru — FAQ</h2><details><summary>How do I find a CNG pump open near me right now?</summary><p>Search 'CNG pump near me' in Google Maps — listings show opening hours. For late-night needs, look for highway stations, which are more likely to be 24×7.</p></details><details><summary>What are CNG pump timings in India?</summary><p>Most CNG stations operate from about 6 AM to 10 PM. Some highway and airport-area stations stay open 24 hours.</p></details><details><summary>Which cities in India have CNG?</summary><p>Delhi NCR, Mumbai, Gujarat cities, Lucknow, Kanpur, Pune and many more across UP, Rajasthan, Punjab, Haryana, MP, Telangana, Karnataka, Tamil Nadu, Kerala, West Bengal and other states.</p></details><details><summary>Why are CNG queues so long in peak hours?</summary><p>Auto-rickshaws and taxis refuel mostly at day start and end. Fill up mid-morning or mid-afternoon for the shortest waits.</p></details></div>
+<div class="card"><h2>🗺 Other cities</h2><div class="cities"><a href="/delhi/">Delhi</a><a href="/mumbai/">Mumbai</a><a href="/bengaluru/">Bengaluru</a><a href="/hyderabad/">Hyderabad</a><a href="/chennai/">Chennai</a><a href="/kolkata/">Kolkata</a><a href="/pune/">Pune</a><a href="/ahmedabad/">Ahmedabad</a><a href="/jaipur/">Jaipur</a><a href="/lucknow/">Lucknow</a><a href="/surat/">Surat</a><a href="/indore/">Indore</a><a href="/chandigarh/">Chandigarh</a><a href="/bhopal/">Bhopal</a><a href="/nagpur/">Nagpur</a></div></div>
+</div></main>
+<footer>CNG Pumps Near Me — an SKM Studio Network site · <a href="https://cngpumpsnearme.pages.dev/">https://cngpumpsnearme.pages.dev</a> · Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL)<br>
+General information only · Emergency? Call <b>112</b></footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const CFG={"cities": {"delhi": {"name": "Delhi", "lat": 28.61, "lon": 77.21}, "mumbai": {"name": "Mumbai", "lat": 19.08, "lon": 72.88}, "bengaluru": {"name": "Bengaluru", "lat": 12.97, "lon": 77.59}, "hyderabad": {"name": "Hyderabad", "lat": 17.39, "lon": 78.49}, "chennai": {"name": "Chennai", "lat": 13.08, "lon": 80.27}, "kolkata": {"name": "Kolkata", "lat": 22.57, "lon": 88.36}, "pune": {"name": "Pune", "lat": 18.52, "lon": 73.86}, "ahmedabad": {"name": "Ahmedabad", "lat": 23.03, "lon": 72.58}, "jaipur": {"name": "Jaipur", "lat": 26.91, "lon": 75.79}, "lucknow": {"name": "Lucknow", "lat": 26.85, "lon": 80.95}, "surat": {"name": "Surat", "lat": 21.17, "lon": 72.83}, "indore": {"name": "Indore", "lat": 22.72, "lon": 75.86}, "chandigarh": {"name": "Chandigarh", "lat": 30.73, "lon": 76.78}, "bhopal": {"name": "Bhopal", "lat": 23.26, "lon": 77.41}, "nagpur": {"name": "Nagpur", "lat": 21.15, "lon": 79.09}}, "filters": [{"k": "h24", "l": "24 hours", "t": "p['opening_hours']=='24/7'"}, {"k": "card", "l": "Card accepted", "t": "p['payment:credit_cards']=='yes'||p['payment:debit_cards']=='yes'"}], "popup": [{"k": "brand", "l": "Brand"}, {"k": "operator", "l": "Operator"}, {"k": "opening_hours", "l": "Hours"}, {"k": "payment:credit_cards", "l": "Cards", "b": 1}, {"k": "phone", "l": "Phone"}], "poiname": "CNG pump", "ac": "#2563eb", "data": null, "startCity": "bengaluru"};
+var DIGIPIN_GRID=[["F","C","9","8"],["J","3","2","7"],["K","4","5","6"],["L","M","P","T"]];
+var BOUNDS={minLat:2.5,maxLat:38.5,minLon:63.5,maxLon:99.5};
+function getDigiPin(lat,lon){
+ if(lat<BOUNDS.minLat||lat>BOUNDS.maxLat||lon<BOUNDS.minLon||lon>BOUNDS.maxLon)return null;
+ var minLat=BOUNDS.minLat,maxLat=BOUNDS.maxLat,minLon=BOUNDS.minLon,maxLon=BOUNDS.maxLon,pin="";
+ for(var level=1;level<=10;level++){
+  var latDiv=(maxLat-minLat)/4,lonDiv=(maxLon-minLon)/4;
+  var row=3-Math.floor((lat-minLat)/latDiv),col=Math.floor((lon-minLon)/lonDiv);
+  row=Math.max(0,Math.min(row,3));col=Math.max(0,Math.min(col,3));
+  pin+=DIGIPIN_GRID[row][col];
+  maxLat=minLat+latDiv*(4-row);minLat=minLat+latDiv*(3-row);
+  minLon=minLon+lonDiv*col;maxLon=minLon+lonDiv*col;}
+ return pin.toUpperCase();}
+const L_=window.L;let map,mk=[],cur=null,flts={},q="",routeL=null;
+const TF={};CFG.filters.forEach(f=>TF[f.k]=new Function("p","return ("+f.t+")"));
+function init(){
+ map=L_.map("map").setView([22.8,79],5);
+ L_.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+ document.getElementById("chips").innerHTML=Object.entries(CFG.cities).map(([s,c])=>'<a class="chip" href="/'+s+'/">'+c.name+'</a>').join("");
+ document.getElementById("filters").innerHTML=CFG.filters.map(f=>'<button class="fbtn" data-f="'+f.k+'">'+f.l+'</button>').join("");
+ document.querySelectorAll(".fbtn").forEach(b=>b.onclick=()=>{flts[b.dataset.f]=!flts[b.dataset.f];b.classList.toggle("on");render()});
+ document.getElementById("q").addEventListener("input",e=>{q=e.target.value.toLowerCase();render()});
+ document.getElementById("locbtn").onclick=()=>{
+  if(!navigator.geolocation)return alert("Geolocation not supported");
+  navigator.geolocation.getCurrentPosition(p=>{
+   let bs=null,bd=1e9;
+   for(const[s,c]of Object.entries(CFG.cities)){const d=Math.hypot(p.coords.latitude-c.lat,p.coords.longitude-c.lon);if(d<bd){bd=d;bs=s}}
+   if(bs){setCity(bs);map.setView([p.coords.latitude,p.coords.longitude],13)}
+  },()=>alert("Location permission denied"));
+ };
+ document.getElementById("addbtn").onclick=()=>{
+  if(map._adding){map._adding=false;document.getElementById("addhint").style.display="none";map.getContainer().style.cursor="";return}
+  map._adding=true;document.getElementById("addhint").style.display="block";map.getContainer().style.cursor="crosshair";
+ };
+ map.on("click",e=>{
+  if(!map._adding)return;
+  map._adding=false;document.getElementById("addhint").style.display="none";map.getContainer().style.cursor="";
+  suggest(e.latlng.lat,e.latlng.lng);
+ });
+ if(CFG.startCity)setCity(CFG.startCity);
+}
+async function setCity(s){
+ if(!s||!CFG.cities[s])return;
+ cur=s;map.setView([CFG.cities[s].lat,CFG.cities[s].lon],11);
+ clearMk();
+ try{const r=await fetch("/data/"+s+".json");const fc=await r.json();CFG.data=fc.features;}catch(e){CFG.data=[]}
+ render();
+}
+function clearMk(){mk.forEach(m=>map.removeLayer(m));mk=[];}
+function pp(p,lat,lon){
+ const dp=getDigiPin(lat,lon);
+ let h='<div class="pp"><b>'+(p.name||p.operator||p.brand||CFG.poiname)+'</b>';
+ (CFG.popup||[]).forEach(f=>{if(p[f.k])h+='<div class="row">'+f.l+': '+(f.b?({yes:"✅",no:"❌",limited:"🟡"}[p[f.k]]||p[f.k]):p[f.k])+'</div>'});
+ if(dp)h+='<div class="row">🛰️ DIGIPIN <b>'+dp+'</b> <span class="cpl" onclick="copyT(\''+dp+'\')">copy</span></div>';
+ h+='<button class="dirb" onclick="routeTo('+lat+','+lon+')">🧭 Directions on map</button></div>';
+ return h;
+}
+function copyT(t){if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast("Copied ✓"))}
+function toast(m){const t=document.getElementById("toast");t.textContent=m;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1800)}
+function render(){
+ if(!CFG.data)return;
+ let n=0;clearMk();
+ CFG.data.forEach(f=>{
+  const p=f.properties;
+  if(q&&!(JSON.stringify(p).toLowerCase().includes(q)))return;
+  for(const[k,v]of Object.entries(flts))if(v&&!TF[k](p))return;
+  n++;
+  const lat=f.geometry.coordinates[1],lon=f.geometry.coordinates[0];
+  const m=L_.circleMarker([lat,lon],{radius:7,weight:1.5,color:"#0f172a",fillColor:p.fee==="no"?"#34d399":(p.fee==="yes"?"#f59e0b":CFG.ac),fillOpacity:.95});
+  m.bindPopup(pp(p,lat,lon));m.addTo(map);mk.push(m);
+ });
+ document.getElementById("count").textContent=n.toLocaleString("en-IN")+" "+CFG.poiname+"s on map · "+(CFG.cities[cur]?CFG.cities[cur].name:"")+" · © OpenStreetMap";
+ if(document.getElementById("citycount"))document.getElementById("citycount").textContent=n.toLocaleString("en-IN");
+}
+async function routeTo(lat,lon){
+ toast("Finding route…");
+ const go=(fromLat,fromLon)=>fetch("https://router.project-osrm.org/route/v1/driving/"+fromLon+","+fromLat+";"+lon+","+lat+"?overview=full&geometries=geojson")
+  .then(r=>r.json()).then(d=>{
+   if(routeL)map.removeLayer(routeL);
+   if(!d.routes||!d.routes[0]){drawLine(fromLat,fromLon,lat,lon);return}
+   routeL=L_.geoJSON(d.routes[0].geometry,{style:{color:CFG.ac,weight:5,opacity:.85}}).addTo(map);
+   map.fitBounds(routeL.getBounds(),{padding:[30,30]});
+   const km=(d.routes[0].distance/1000).toFixed(1),min=Math.round(d.routes[0].duration/60);
+   document.getElementById("routeinfo").innerHTML="🧭 "+km+" km · ~"+min+" min <span class='cpl' onclick='clearRoute()'>clear ✕</span>";
+   toast("Route drawn on map ✓");
+  }).catch(()=>drawLine(null));
+ const fallback=()=>{toast("Location not allowed — routing from city centre");go(CFG.cities[cur].lat,CFG.cities[cur].lon)};
+ if(navigator.geolocation)navigator.geolocation.getCurrentPosition(p=>go(p.coords.latitude,p.coords.longitude),fallback);
+ else go(CFG.cities[cur].lat,CFG.cities[cur].lon);
+}
+function clearRoute(){if(routeL){map.removeLayer(routeL);routeL=null}document.getElementById("routeinfo").innerHTML=""}
+function drawLine(a,b,c,d){
+ if(routeL)map.removeLayer(routeL);
+ routeL=L_.polyline([[a,b],[c,d]],{color:CFG.ac,weight:4,dashArray:"8 8"}).addTo(map);
+ map.fitBounds(routeL.getBounds(),{padding:[30,30]});
+ document.getElementById("routeinfo").innerHTML="🧭 straight-line shown (route service busy)";
+}
+function suggest(lat,lon){
+ const dp=getDigiPin(lat,lon)||"outside-range";
+ const title=encodeURIComponent("Suggested "+CFG.poiname+" at "+dp);
+ const body=encodeURIComponent("New "+CFG.poiname+" suggestion:\n\n- Latitude: "+lat.toFixed(6)+"\n- Longitude: "+lon.toFixed(6)+"\n- DIGIPIN: "+dp+"\n- City: \n- Name / operator: \n- Opening hours: \n- Free or paid: \n- Notes: \n\n(Alternatively edit OpenStreetMap directly - the map picks it up automatically.)");
+ const url="https://github.com/skmstudioservices-cyber/cngpumpsnearme/issues/new?title="+title+"&body="+body;
+ L_.popup({maxWidth:340}).setLatLng([lat,lon]).setContent(
+  '<div class="pp"><b>➕ Suggested spot</b><div class="row">📍 '+lat.toFixed(5)+", "+lon.toFixed(5)+'</div><div class="row">🛰️ DIGIPIN <b>'+dp+'</b> <span class="cpl" onclick="copyT(\''+dp+'\')">copy</span></div><div class="row" style="margin:6px 0">Know this spot? Suggest it publicly - approved spots appear after review:</div><a class="dirb" style="display:block;text-align:center;text-decoration:none" href="'+url+'" target="_blank" rel="noopener">Suggest on GitHub ↗</a></div>').openOn(map);
+}
+init();
+</script>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>
