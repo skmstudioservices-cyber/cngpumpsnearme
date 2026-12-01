@@ -65,5 +65,124 @@
       "url": "https://pngrb.gov.in/",
       "note": "Official downstream gas-sector regulator information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "cng-pump-near-me-open-now-checklist",
+      "kicker": "CNG station opening checks",
+      "categoryLabel": "CNG station",
+      "title": "CNG Pump Near Me Open Now: What to Check Before You Drive",
+      "description": "A practical checklist for verifying CNG station operation, vehicle access, route details and backup options before leaving.",
+      "intro": "A map can help you discover a nearby CNG station, but a pin does not confirm that gas is dispensing at this moment. Use the map to shortlist a location, then verify the operating status and access details with the station or its operator before making a dedicated trip.",
+      "sections": [
+        {
+          "heading": "Verify that the station is dispensing",
+          "body": "Opening hours and actual dispensing status are not always the same. A station may be listed as open while a dispenser is temporarily unavailable, a queue is long or supply is interrupted. Check an operator's official app, helpline or station contact where available. Treat third-party map labels as a starting point, not a live status feed.",
+          "points": [
+            "Check the operator's current station listing or contact channel.",
+            "Confirm that CNG dispensing is available for your vehicle type.",
+            "Ask about temporary closures or access restrictions before a long detour."
+          ]
+        },
+        {
+          "heading": "Check the approach route and vehicle access",
+          "body": "Before setting out, confirm the entrance is reachable from your side of the road and that the station accepts your vehicle category. A station shown close to a highway may require a turn, service-road exit or U-turn. Review the route rather than relying only on straight-line distance.",
+          "points": [
+            "Check the exact entrance and the direction of approach.",
+            "Confirm any vehicle, height or site-access restrictions.",
+            "Avoid stopping on a highway shoulder if the station is unavailable."
+          ]
+        },
+        {
+          "heading": "Keep a backup station in your plan",
+          "body": "When the next refuelling stop is important, identify another authorised station along a safe route. Do not assume that the nearest map result is the only option or that a historic listing is still operating. Use your vehicle's range display and manufacturer guidance to decide when to refuel.",
+          "points": [
+            "Shortlist a second authorised station before travelling.",
+            "Check current rates at the dispenser rather than relying on old online prices.",
+            "Keep the station receipt and use official support channels for billing issues."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does a CNG map show whether a pump is open right now?",
+          "a": "Only a verified live operator feed can confirm current dispensing status. A map listing may be delayed, so check the operator or station before travelling."
+        },
+        {
+          "q": "What should I confirm before driving to a CNG pump?",
+          "a": "Confirm current dispensing, vehicle compatibility, entrance and access restrictions. For a longer detour, identify a second authorised station as a backup."
+        },
+        {
+          "q": "Can I rely on a listed 24-hour CNG station?",
+          "a": "Treat 24-hour labels as directory information unless the operator confirms current service. Maintenance, supply or access conditions can change."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Petroleum and Natural Gas Regulatory Board",
+          "url": "https://pngrb.gov.in/",
+          "note": "Official regulator information for India's downstream gas sector."
+        }
+      ]
+    },
+    {
+      "slug": "cng-highway-refuelling-stop-planning",
+      "kicker": "CNG highway trip planning",
+      "categoryLabel": "CNG station",
+      "title": "CNG Pumps on Indian Highways: Plan a Safer Refuelling Stop",
+      "description": "Plan a CNG highway stop by checking station access, vehicle compatibility, current dispensing and safe refuelling procedures.",
+      "intro": "A highway CNG stop needs more than a nearby map pin. Check whether the station is accessible from your direction of travel, whether it serves your vehicle and whether dispensing is currently available. Use your vehicle's range information and route conditions instead of relying on a fixed distance rule.",
+      "sections": [
+        {
+          "heading": "Plan stops around your vehicle and route",
+          "body": "CNG range varies with vehicle model, cylinder capacity, load, driving style, traffic and road conditions. Follow the vehicle manufacturer's guidance and use the range shown by your vehicle as a planning aid. Do not assume that stations are evenly spaced or that every station on a route is open.",
+          "points": [
+            "Check the vehicle manual and current range estimate.",
+            "Map a primary station and a second authorised alternative.",
+            "Allow for route changes, detours and queues."
+          ]
+        },
+        {
+          "heading": "Verify highway station access before arrival",
+          "body": "A station may appear close to a highway but be reachable only from one carriageway or via a service road. Check the exact entrance, legal turn and direction of approach before committing to a stop. Never reverse, cross a divider or stop in a live traffic lane to reach a station.",
+          "points": [
+            "Confirm the entrance and road side in the map.",
+            "Check whether a service road or designated exit is required.",
+            "Choose a safe, legal route even when it adds distance."
+          ]
+        },
+        {
+          "heading": "Use authorised refuelling and safety procedures",
+          "body": "CNG refuelling should follow the station's approved operating procedure and the vehicle manufacturer's instructions. Switch off the engine, follow staff directions and do not alter hoses, nozzles, cylinders or fittings. If you suspect a leak or notice damaged equipment, stop and alert station staff immediately.",
+          "points": [
+            "Use a designated CNG station and approved vehicle system.",
+            "Follow trained station staff and posted safety instructions.",
+            "Keep ignition sources away from the dispenser and report suspected leaks."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How far apart are CNG pumps on Indian highways?",
+          "a": "There is no single safe spacing that applies to every route. Station availability varies by corridor and operator; plan using verified station locations, your vehicle's range information and a backup option."
+        },
+        {
+          "q": "Can I enter a highway CNG station from either direction?",
+          "a": "Not always. Access may depend on carriageway, service roads, medians and designated exits. Check the actual entrance and follow road signs."
+        },
+        {
+          "q": "What should I do if a CNG pump is unavailable during a trip?",
+          "a": "Do not stop on the highway shoulder to improvise. Use your planned alternative authorised station and follow your vehicle's range and safety guidance."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Petroleum and Natural Gas Regulatory Board",
+          "url": "https://pngrb.gov.in/",
+          "note": "Official regulator information for India's downstream gas sector."
+        }
+      ]
+    }
   ]
 }
